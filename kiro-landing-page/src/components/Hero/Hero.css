@@ -1,0 +1,135 @@
+.hero {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-white);
+}
+
+.hero__content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xxl);
+  min-height: 640px;
+}
+
+.hero__text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero__title {
+  margin: 0 0 var(--spacing-md) 0;
+  color: var(--color-primary);
+}
+
+.hero__subtitle {
+  margin: 0 0 var(--spacing-xl) 0;
+  max-width: 500px;
+}
+
+.hero__cta {
+  margin-top: var(--spacing-md);
+}
+
+.hero__image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__image {
+  width: 100%;
+  max-width: 1280px;
+  height: 640px;
+  object-fit: cover;
+  border-radius: var(--border-radius-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero__image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Tablet Styles */
+@media (max-width: 1023px) {
+  .hero {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .hero__content {
+    gap: var(--spacing-xl);
+    min-height: 500px;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero__text {
+    max-width: 100%;
+    order: 1;
+  }
+  
+  .hero__image-container {
+    order: 2;
+    width: 100%;
+  }
+  
+  .hero__title {
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .hero__subtitle {
+    margin-bottom: var(--spacing-lg);
+    max-width: 100%;
+  }
+  
+  .hero__image {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .hero {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .hero__content {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-lg);
+    min-height: auto;
+  }
+  
+  .hero__text {
+    max-width: 100%;
+    order: 1;
+  }
+  
+  .hero__image-container {
+    order: 2;
+    width: 100%;
+  }
+  
+  .hero__image {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius-md);
+  }
+  
+  .hero__title {
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-hero);
+    line-height: var(--line-height-tight);
+  }
+  
+  .hero__subtitle {
+    margin-bottom: var(--spacing-md);
+    max-width: 100%;
+    font-size: var(--font-size-body);
+  }
+  
+  .hero__cta {
+    margin-top: var(--spacing-sm);
+  }
+}

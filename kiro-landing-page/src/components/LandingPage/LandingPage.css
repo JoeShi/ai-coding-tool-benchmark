@@ -1,0 +1,38 @@
+/* LandingPage Component Styles */
+.landing-page {
+  min-height: 100vh;
+  background-color: var(--color-white);
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  position: relative;
+}
+
+/* Ensure proper component spacing and layout */
+.landing-page > * {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Remove default margins between components for precise control */
+.landing-page > * + * {
+  margin-top: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1023px) {
+  .landing-page {
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .landing-page {
+    min-height: 100vh;
+    font-size: var(--font-size-body);
+  }
+  
+  /* Ensure all child components have proper mobile spacing */
+  .landing-page > * {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

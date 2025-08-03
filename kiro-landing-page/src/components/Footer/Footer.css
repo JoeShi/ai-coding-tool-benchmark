@@ -1,0 +1,219 @@
+.footer {
+  background-color: var(--color-white);
+  padding: var(--spacing-xxl) 0;
+}
+
+/* CTA Section */
+.footer__cta-section {
+  background-color: var(--color-background-secondary);
+  padding: var(--spacing-xxl);
+  border-radius: var(--border-radius-md);
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.footer__cta-title {
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-primary);
+}
+
+.footer__cta-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__cta-button {
+  min-width: 120px;
+}
+
+/* Separator */
+.footer__separator {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: var(--spacing-xl) 0;
+}
+
+/* Footer Content */
+.footer__content {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: var(--spacing-xl);
+  align-items: start;
+}
+
+/* Brand Section */
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__site-name {
+  font-size: var(--font-size-card-title);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary);
+  margin: 0;
+}
+
+/* Links Section */
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.footer__link-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__link-group-title {
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary);
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.footer__link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.footer__link-item {
+  margin: 0;
+}
+
+.footer__link {
+  color: var(--color-text-footer);
+  text-decoration: none;
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-regular);
+  transition: opacity 0.2s ease;
+}
+
+.footer__link:hover {
+  opacity: 0.7;
+}
+
+.footer__link:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: var(--border-radius-sm);
+}
+
+/* Social Section */
+.footer__social {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+/* Responsive Design */
+@media (max-width: 1023px) {
+  .footer {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .footer__cta-section {
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .footer__cta-title {
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-section-title);
+  }
+  
+  .footer__cta-buttons {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    align-items: center;
+  }
+  
+  .footer__cta-button {
+    min-width: 200px;
+  }
+  
+  .footer__content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    text-align: center;
+  }
+  
+  .footer__links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .footer__link-group {
+    text-align: center;
+  }
+  
+  .footer__social {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .footer__cta-section {
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .footer__cta-title {
+    font-size: var(--font-size-section-title);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .footer__cta-buttons {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    align-items: center;
+  }
+  
+  .footer__cta-button {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .footer__content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    text-align: center;
+  }
+  
+  .footer__links {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  .footer__link-group {
+    text-align: center;
+  }
+  
+  .footer__link-group-title {
+    font-size: var(--font-size-card-title);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .footer__link {
+    font-size: var(--font-size-nav);
+  }
+  
+  .footer__social {
+    justify-content: center;
+  }
+  
+  .footer__site-name {
+    font-size: var(--font-size-section-title);
+  }
+}
